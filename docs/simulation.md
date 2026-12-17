@@ -163,7 +163,7 @@ DC simulation (schematic) with the trim code 1010, for five process corners of t
 
 Each range covers the three temperatures and both loads (0.5 mA and 20 mA).
 
-- The output voltage follows mainly the NMOS threshold voltage of the reference: it is low when the NMOS transistors are fast and high when they are slow. This is the variation the trim is meant to correct.
+- The output voltage appears to follow mainly the NMOS threshold voltage of the reference : it is low when the NMOS transistors are fast and high when they are slow. This is the variation the trim is meant to correct.
 - Temperature has little effect: about +12 mV between −40 °C and 80 °C in the typical corner. The quiescent current increases with temperature, from about 115 µA at −40 °C to about 150 µA at 80 °C.
 - With the trim range of −156 mV / +93 mV around code 1010, the fast corners (FF, FS) cannot reach 1.8 V (about 1.72 V to 1.74 V with code 1111), and the slow corners only just reach it (about 1.81 V to 1.83 V with code 0000).
 - In the slow corners at \( V_{IN} \) = 1.83 V, the untrimmed LDO is in dropout, since it tries to regulate close to 2 V.
