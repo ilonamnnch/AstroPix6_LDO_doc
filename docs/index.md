@@ -46,14 +46,3 @@ Details and conditions are given in [Simulation](simulation.md).
 | `VOUT` | `o_ldo_vout` | Regulated output, 1.8 V |
 | `GND` | `io_ldo_gnd` | Ground |
 | `tune<3:0>` | `i_ldo_tune<3:0>` | Trim code, 0 V or 1.8 V per bit. `tune<3>` is the most significant bit |
-
-## Cell hierarchy
-
-Library `AstroPix_ER_LDO_ilo`:
-
-| Cell | Content |
-|---|---|
-| `SUPER_Top_LDO` | The LDO and four analog pads on `tune<3:0>` |
-| `Top_LDO_v2_nic` | The LDO: pass transistor, feedback, compensation, reference and amplifier |
-| `Reg_Ref_wstartup_amp_iout_nic` | Voltage reference with start-up circuit and trim |
-| `Reg_DiffAmp_ilo_v2good_v2` | Error amplifier |
