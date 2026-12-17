@@ -58,8 +58,7 @@ The output increases with every code step, by 13 mV to 22 mV.
 
 Below the minimum input voltage, the pass transistor is fully on and the output simply follows the input, about 26 mV lower at 20 mA.
 
-At 20 mA and 2 V, the efficiency is 1.805 V × 20 mA / (2 V × 20.14 mA) = 89.6 %, close to the limit \( V_{OUT}/V_{IN} \) = 90.3 % of any linear regulator.
-
+At 2 V and 20 mA, the efficiency is about 89.6 %. This is close to the best a linear regulator can do: since the whole load current flows through the pass transistor, the efficiency can never exceed V_OUT/V_IN, which is 90.3 % at 2 V and about 98 % at 1.83 V.
 ## Load step
 
 The load current steps from 0.5 mA to 20 mA at 20 µs and back at 120 µs, with 10 ns edges.
