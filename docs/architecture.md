@@ -64,7 +64,7 @@ The output voltage depends strongly on the process (see [Simulation](simulation.
 
 The trim also changes the reference current, so the bias of the amplifier and the quiescent current change slightly with the code (120 µA to 146 µA over the 16 codes).
 
-The reference also contains a start-up circuit made of long high-threshold transistors (320 nm / 10 µm) and an amplifier that equalizes the drain voltages of its PMOS current mirror. This amplifier improves the rejection of supply variations: the low-frequency PSRR of the LDO went from −20 dB with the first reference to −39 dB with this one.
+The reference also contains a start-up circuit made of long high-threshold transistors (320 nm / 10 µm) and an amplifier that equalizes the drain voltages of its PMOS current mirror. With this new reference, the low-frequency PSRR of the LDO went from −20 dB to −39 dB.
 
 ## Pad cells
 
