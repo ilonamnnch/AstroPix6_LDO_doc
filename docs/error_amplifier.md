@@ -38,7 +38,7 @@ The amplifier is a symmetric OTA. The input transistors convert the difference b
 
 **Compensation node.** The node between M12 and M7 has a low impedance. Connecting C0 there feeds output variations back into the amplifier without slowing down its high-impedance output.
 
-**Bulks.** The input transistors are isolated NMOS (`lvti`) with their bulk on the common source node, which removes the body effect. The PMOS cascodes have their bulk on `VDD` and the NMOS cascodes on `GND`, which simplifies the layout.
+**Bulks.** The input transistors are isolated NMOS (`lvti`) with their bulk connected to the common source node of the pair. The PMOS cascodes have their bulk on `VDD` and the NMOS cascodes on `GND`, which simplifies the layout.
 
 ## Performance in the loop
 
