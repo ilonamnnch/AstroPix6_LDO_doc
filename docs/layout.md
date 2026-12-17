@@ -4,10 +4,7 @@
 
 | Parameter | Value |
 |---|---|
-| Size | 967.17 µm × 144.24 µm |
 | Technology | LFoundry LF15A, 150 nm HV-CMOS (PDK `cmos150`) |
-| Area available on the chip | 1.8 mm × 1.8 mm |
-| Verification of `Top_LDO_v2` | DRC and LVS clean (27 November 2026) |
 
 <!-- TODO: add a screenshot of the layout with the main blocks labelled -->
 
@@ -39,5 +36,3 @@ The parasitic extraction is done with Calibre xRC on `SUPER_Top_LDO` (LDO and tu
 !!! info "Pad cells and LVS"
 
     In a first version of the `SUPER_Top_LDO` layout, the NISO and PSUB layers were drawn on top of each other at two places (also flagged by DRC). The extraction then found a forward-biased P-well/N-isolation diode between `VIN` and `GND`, which drew about 7.8 mA. This has been corrected.
-
-    The remaining LVS discrepancies of `SUPER_Top_LDO` alone (an extra deep N-well net, area differences of parasitic diodes and of C0) do not affect the simulation results and do not appear at full-chip level.
