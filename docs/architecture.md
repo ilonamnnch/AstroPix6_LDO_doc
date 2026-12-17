@@ -41,7 +41,7 @@ The drawback of such a large transistor is its large gate capacitance, which slo
 The regulation loop contains two slow nodes: the gate of M0, because of its large capacitance, and the output, because of the load capacitor (up to 100 nF). Without compensation, these two nodes would make the loop oscillate. Two elements prevent this:
 
 - **C1 and R0** connect the gate of M0 to the output. The capacitor separates the two slow nodes in frequency so that one of them dominates (Miller compensation). The resistor in series improves the phase margin.
-- **C0** connects the output to an internal low-impedance node of the amplifier (`compensation` pin). Output variations are fed back into the amplifier through this path, which speeds up the reaction to load changes.
+- **C0** connects the output to an internal low-impedance node of the amplifier (`compensation` pin). Output variations are fed back into the amplifier through this path, which takes part in the compensation without loading the high-impedance output of the amplifier.
 
 A first stable version needed 200 pF for C1, which was too large for the chip. Lowering the bias current of the amplifier reduced its bandwidth and allowed C1 to be halved to 100 pF.
 
