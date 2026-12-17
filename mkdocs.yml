@@ -1,0 +1,38 @@
+site_name: "AstroPix 6 LDO Documentation"
+
+theme:
+  name: material
+  language: en
+  features:
+    - navigation.sections
+    - navigation.top
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+nav:
+  - Overview: index.md
+  - Architecture: architecture.md
+  - Error amplifier: error_amplifier.md
+  - Layout: layout.md
+  - Simulation: simulation.md
+
+plugins:
+  - search
+
+markdown_extensions:
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.superfences
+  - admonition
+  - pymdownx.details
+  - tables
+  - attr_list
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
+
+site_author: Ilona Münnich
+site_url: https://ilonamnnch.github.io/AstroPix6_LDO_doc/
